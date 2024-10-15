@@ -1,0 +1,1 @@
+When you solve a problem that someone else might run into, write about it here!
