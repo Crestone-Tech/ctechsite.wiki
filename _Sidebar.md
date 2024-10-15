@@ -1,1 +1,1 @@
-[Problems and Solutions](./problems)
+[Problems and Solutions](./solutions)
